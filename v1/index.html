@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avatara</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Tab icon: letter "A" on the accent color (inline, no extra file) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23D7263D'/%3E%3Ctext x='32' y='47' font-family='Arial,sans-serif' font-size='42' font-weight='700' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Unbounded (headings) and Inter (text), both with Cyrillic. Loaded from Google Fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Unbounded:wght@600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../shared/style.css">
+  <script src="../shared/app.js" defer></script>
+</head>
+
+<!-- Version settings: all layout comes from ../shared/. Do not add CSS or JS here. -->
+<body data-version="1" data-default-lang="de" data-mascot="false">
+  <a class="skip-link" href="#main" data-ui="skip">Zum Inhalt springen</a>
+
+  <!-- 1. Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- LOGO SLOT: app.js replaces this text with shared/img/logo.svg if that file exists -->
+      <a class="brand" id="brand" href="./"><span class="brand__text">Avatara</span></a>
+      <nav class="lang-switch" id="lang-switch" aria-label="Sprache"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="load-error container">Please enable JavaScript to view this page.</p></noscript>
+
+    <!-- 2. Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="badge" data-i18n="hero.badge"></p>
+          <h1 class="hero__headline" data-i18n="hero.headline"></h1>
+          <p class="hero__subline" data-i18n="hero.subline"></p>
+          <a class="btn" href="#form" data-i18n="hero.cta"></a>
+        </div>
+        <!-- HERO PHOTO SLOT: app.js loads shared/img/hero-v1.jpg (JPG, 1200 x 900 px, 4:3, under 250 KB) -->
+        <div class="hero__media is-placeholder" id="hero-media" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <h2 class="section__title" data-ui="how"></h2>
+        <ol class="steps" id="steps"></ol>
+      </div>
+    </section>
+
+    <!-- 4. Examples -->
+    <section class="section" id="examples" style="padding-top:0">
+      <div class="container">
+        <h2 class="section__title" data-ui="examples"></h2>
+        <ul class="examples" id="examples-list"></ul>
+      </div>
+    </section>
+
+    <!-- 5. Price hint -->
+    <section class="section section--soft" id="price">
+      <div class="container price">
+        <h2 class="section__title" data-i18n="price.label"></h2>
+        <p class="price__value" data-i18n="price.value"></p>
+        <p class="price__note" data-i18n="price.note"></p>
+      </div>
+    </section>
+
+    <!-- 6. Rules and trust -->
+    <section class="section" id="rules">
+      <div class="container">
+        <h2 class="section__title" data-i18n="rules.title"></h2>
+        <ul class="rules__list" id="rules-list"></ul>
+      </div>
+    </section>
+
+    <!-- 7. Request form (Tally embed is created by app.js) -->
+    <section class="section section--dark" id="form">
+      <div class="container">
+        <h2 class="section__title" data-i18n="form.title"></h2>
+        <p class="form__note" data-i18n="form.note"></p>
+        <div class="form-card" id="form-embed"></div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title" data-ui="faq"></h2>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <!-- Contact: app.js fills in CONTACT_EMAIL and hides this link while the email is empty -->
+      <a id="footer-contact" href="#" data-i18n="footer.contact" hidden></a>
+      <a id="footer-privacy" href="../privacy/" data-i18n="footer.privacy"></a>
+      <!-- IMPRINT PLACEHOLDER: replace "#" with the imprint page address when it exists (decided: later) -->
+      <a id="footer-imprint" href="#" data-i18n="footer.imprint"></a>
+    </div>
+  </footer>
+</body>
+</html>

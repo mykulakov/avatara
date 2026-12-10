@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Avatara – Dein Mensch vor Ort in Kärnten",
+    "description": "Jemand fährt für dich hin und zeigt dir live per Video, was du sehen willst. Früher Zugang in Kärnten: Stell deine Anfrage."
+  },
+  "hero": {
+    "badge": "Früher Zugang",
+    "headline": "Dein Mensch vor Ort in Kärnten: er fährt hin, du schaust live zu",
+    "subline": "Du sagst, was du sehen willst. Ein Mensch vor Ort zeigt es dir live per Video.",
+    "cta": "Anfrage stellen"
+  },
+  "steps": [
+    {
+      "title": "Du beschreibst die Aufgabe",
+      "text": "Was soll angeschaut, gemessen oder gefragt werden? Und wo?"
+    },
+    {
+      "title": "Ein Mensch vor Ort geht live",
+      "text": "Die Person vor Ort startet das Video und ist für dich am Ort."
+    },
+    {
+      "title": "Du führst und bekommst alles",
+      "text": "Du sagst, wohin die Kamera soll, und erhältst Fotos, Video und Antworten."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Auto oder Ding von willhaben ansehen",
+      "text": "Das Angebot liegt in einer anderen Stadt. Du siehst es live per Video."
+    },
+    {
+      "title": "Wohnungsbesichtigung",
+      "text": "Zimmer ausmessen, Zustand zeigen, die Umgebung ansehen."
+    },
+    {
+      "title": "Haus oder Hütte nach dem Sturm",
+      "text": "Es gehört dir, und du willst wissen, ob alles in Ordnung ist."
+    },
+    {
+      "title": "Gibt es das im Geschäft?",
+      "text": "Jemand schaut nach, ob der Artikel im Regal liegt, und zeigt ihn dir."
+    }
+  ],
+  "price": {
+    "label": "Preis",
+    "value": "ab 25 €",
+    "note": "Richtwert für den Test, noch nicht verbindlich. Der Preis hängt von Aufwand und Dauer ab."
+  },
+  "rules": {
+    "title": "Was wir tun und was nicht",
+    "items": [
+      "Wir schauen, zeigen, fragen und messen. Das ersetzt eine Fahrt, keine zertifizierte Prüfung oder Begutachtung.",
+      "Gefilmt wird nur mit Zustimmung der Person, der der Ort gehört. Keine erkennbaren Fremden im Bild, keine heimlichen Aufnahmen.",
+      "Aufgaben, bei denen es um eine bestimmte Person geht (wo sie ist, ob sie zu Hause ist, wen sie trifft), nehmen wir nicht an.",
+      "Der Mensch vor Ort kauft, holt, übergibt, verschickt und unterschreibt nichts.",
+      "Der Mensch vor Ort kann jede Aufgabe ohne Nachteile ablehnen."
+    ]
+  },
+  "form": {
+    "title": "Anfrage stellen",
+    "note": "Beschreib kurz, was gemacht werden soll. Wir melden uns innerhalb von 24 Stunden."
+  },
+  "faq": [
+    {
+      "q": "Kostet die Anfrage etwas?",
+      "a": "Nein. Die Anfrage ist kostenlos und unverbindlich. Auf dieser Seite bezahlst du nichts."
+    },
+    {
+      "q": "Wer ist der Mensch vor Ort?",
+      "a": "Am Anfang kümmern wir uns selbst darum oder fragen jemanden aus der Region. Wer es am Ende ist, besprechen wir vorher mit dir."
+    },
+    {
+      "q": "Kann ich auch etwas kaufen oder abholen lassen?",
+      "a": "Nein. Im Test kauft, holt, übergibt oder unterschreibt der Mensch vor Ort nichts."
+    },
+    {
+      "q": "Was passiert nach meiner Anfrage?",
+      "a": "Wir antworten innerhalb von 24 Stunden und klären mit dir, ob und wie wir die Aufgabe umsetzen können."
+    }
+  ],
+  "footer": {
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum"
+  }
+}

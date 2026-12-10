@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Avatara – La tua persona sul posto in Carinzia",
+    "description": "Qualcuno va sul posto per te e ti mostra in diretta video ciò che vuoi vedere. Accesso anticipato in Carinzia: invia la tua richiesta."
+  },
+  "hero": {
+    "badge": "Accesso anticipato",
+    "headline": "La tua persona sul posto in Carinzia: lei ci va, tu guardi in diretta",
+    "subline": "Tu dici cosa vuoi vedere. Una persona sul posto te lo mostra in diretta video.",
+    "cta": "Invia una richiesta"
+  },
+  "steps": [
+    {
+      "title": "Descrivi il compito",
+      "text": "Cosa si deve guardare, misurare o chiedere? E dove?"
+    },
+    {
+      "title": "Una persona sul posto va in diretta",
+      "text": "La persona sul posto avvia il video ed è lì al posto tuo."
+    },
+    {
+      "title": "Tu guidi e ricevi tutto",
+      "text": "Dici dove puntare la videocamera e ricevi foto, video e risposte."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Vedere un’auto o un oggetto da willhaben",
+      "text": "L’annuncio è in un’altra città. Lo vedi in diretta video."
+    },
+    {
+      "title": "Visita di un appartamento",
+      "text": "Misurare le stanze, mostrare le condizioni, guardare i dintorni."
+    },
+    {
+      "title": "Casa o baita dopo la tempesta",
+      "text": "È tua e vuoi sapere se è tutto a posto."
+    },
+    {
+      "title": "Ce l’hanno in negozio?",
+      "text": "Qualcuno controlla se l’articolo è sullo scaffale e te lo mostra."
+    }
+  ],
+  "price": {
+    "label": "Prezzo",
+    "value": "da 25 €",
+    "note": "Valore indicativo per il test, non ancora vincolante. Il prezzo dipende da impegno e durata."
+  },
+  "rules": {
+    "title": "Cosa facciamo e cosa no",
+    "items": [
+      "Guardiamo, mostriamo, chiediamo e misuriamo. Questo sostituisce un viaggio, non un controllo o una perizia certificati.",
+      "Si filma solo con il consenso di chi è proprietario del luogo. Nessun estraneo riconoscibile nell’inquadratura, nessuna registrazione nascosta.",
+      "Non accettiamo compiti che riguardano una persona specifica (dove si trova, se è in casa, chi incontra).",
+      "La persona sul posto non compra, non ritira, non consegna, non spedisce e non firma nulla.",
+      "La persona sul posto può rifiutare qualsiasi compito senza conseguenze."
+    ]
+  },
+  "form": {
+    "title": "Invia una richiesta",
+    "note": "Descrivi brevemente cosa va fatto. Ti rispondiamo entro 24 ore."
+  },
+  "faq": [
+    {
+      "q": "La richiesta ha un costo?",
+      "a": "No. La richiesta è gratuita e non vincolante. Su questa pagina non paghi nulla."
+    },
+    {
+      "q": "Chi è la persona sul posto?",
+      "a": "All’inizio ce ne occupiamo noi o chiediamo a qualcuno della zona. Chi sarà lo decidiamo prima con te."
+    },
+    {
+      "q": "Posso far comprare o ritirare qualcosa?",
+      "a": "No. Durante il test la persona sul posto non compra, non ritira, non consegna e non firma nulla."
+    },
+    {
+      "q": "Cosa succede dopo la mia richiesta?",
+      "a": "Rispondiamo entro 24 ore e definiamo con te se e come possiamo svolgere il compito."
+    }
+  ],
+  "footer": {
+    "contact": "Contatto",
+    "privacy": "Privacy",
+    "imprint": "Note legali"
+  }
+}

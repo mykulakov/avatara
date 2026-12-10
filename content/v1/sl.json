@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Avatara – Tvoj človek na kraju samem na Koroškem",
+    "description": "Nekdo gre namesto tebe tja in ti v živo prek videa pokaže, kar želiš videti. Zgodnji dostop na Koroškem: pošlji povpraševanje."
+  },
+  "hero": {
+    "badge": "Zgodnji dostop",
+    "headline": "Tvoj človek na kraju samem na Koroškem: on gre tja, ti gledaš v živo",
+    "subline": "Ti poveš, kaj želiš videti. Človek na kraju ti to v živo pokaže prek videa.",
+    "cta": "Pošlji povpraševanje"
+  },
+  "steps": [
+    {
+      "title": "Opišeš nalogo",
+      "text": "Kaj naj si ogledamo, izmerimo ali vprašamo? In kje?"
+    },
+    {
+      "title": "Človek na kraju gre v živo",
+      "text": "Oseba na kraju zažene video in je tam namesto tebe."
+    },
+    {
+      "title": "Ti vodiš in dobiš vse",
+      "text": "Poveš, kam naj usmeri kamero, in dobiš fotografije, video in odgovore."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Ogled avtomobila ali predmeta z willhaben",
+      "text": "Oglas je v drugem mestu. Vidiš ga v živo prek videa."
+    },
+    {
+      "title": "Ogled stanovanja",
+      "text": "Izmeriti sobe, pokazati stanje, ogledati si okolico."
+    },
+    {
+      "title": "Hiša ali koča po neurju",
+      "text": "Tvoja je in želiš vedeti, ali je vse v redu."
+    },
+    {
+      "title": "Ali je to v trgovini na zalogi?",
+      "text": "Nekdo preveri, ali je izdelek na polici, in ti ga pokaže."
+    }
+  ],
+  "price": {
+    "label": "Cena",
+    "value": "od 25 €",
+    "note": "Okvirna vrednost za test, še ni zavezujoča. Cena je odvisna od truda in trajanja."
+  },
+  "rules": {
+    "title": "Kaj počnemo in česa ne",
+    "items": [
+      "Gledamo, kažemo, sprašujemo in merimo. To nadomesti pot, ne certificiranega pregleda ali strokovne ocene.",
+      "Snemamo samo s soglasjem osebe, ki je lastnica kraja. Brez prepoznavnih tujcev v kadru, brez skritega snemanja.",
+      "Nalog, ki zadevajo določeno osebo (kje je, ali je doma, koga sreča), ne sprejemamo.",
+      "Oseba na kraju nič ne kupi, prevzame, preda, pošlje ali podpiše.",
+      "Oseba na kraju lahko vsako nalogo zavrne brez posledic."
+    ]
+  },
+  "form": {
+    "title": "Pošlji povpraševanje",
+    "note": "Na kratko opiši, kaj je treba narediti. Odgovorimo ti v 24 urah."
+  },
+  "faq": [
+    {
+      "q": "Ali povpraševanje kaj stane?",
+      "a": "Ne. Povpraševanje je brezplačno in nezavezujoče. Na tej strani ne plačaš ničesar."
+    },
+    {
+      "q": "Kdo je oseba na kraju?",
+      "a": "Na začetku to naredimo sami ali vprašamo koga iz regije. Kdo bo to, se vnaprej dogovorimo s teboj."
+    },
+    {
+      "q": "Ali lahko naročim nakup ali prevzem?",
+      "a": "Ne. Med testom oseba na kraju nič ne kupi, prevzame, preda ali podpiše."
+    },
+    {
+      "q": "Kaj se zgodi po mojem povpraševanju?",
+      "a": "Odgovorimo v 24 urah in s tabo razjasnimo, ali in kako lahko nalogo izvedemo."
+    }
+  ],
+  "footer": {
+    "contact": "Stik",
+    "privacy": "Zasebnost",
+    "imprint": "Impressum"
+  }
+}

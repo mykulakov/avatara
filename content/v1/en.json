@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "title": "Avatara – Your person on site in Carinthia",
+    "description": "Someone goes there for you and shows you live on video what you want to see. Early access in Carinthia: send your request."
+  },
+  "hero": {
+    "badge": "Early access",
+    "headline": "Your person on site in Carinthia: they go there, you watch live",
+    "subline": "You say what you want to see. A person on site shows it to you live on video.",
+    "cta": "Send a request"
+  },
+  "steps": [
+    {
+      "title": "You describe the task",
+      "text": "What should be looked at, measured or asked? And where?"
+    },
+    {
+      "title": "A person on site goes live",
+      "text": "The person on site starts the video and is there for you."
+    },
+    {
+      "title": "You guide and get everything",
+      "text": "You say where the camera should point, and you get photos, video and answers."
+    }
+  ],
+  "examples": [
+    {
+      "title": "See a car or item from willhaben",
+      "text": "The listing is in another town. You see it live on video."
+    },
+    {
+      "title": "Flat viewing",
+      "text": "Measure the rooms, show the condition, look at the neighbourhood."
+    },
+    {
+      "title": "House or cabin after the storm",
+      "text": "It belongs to you, and you want to know if everything is fine."
+    },
+    {
+      "title": "Is it in stock at the shop?",
+      "text": "Someone checks whether the item is on the shelf and shows it to you."
+    }
+  ],
+  "price": {
+    "label": "Price",
+    "value": "from 25 €",
+    "note": "A guide for the test, not binding yet. The price depends on effort and duration."
+  },
+  "rules": {
+    "title": "What we do and what we don’t",
+    "items": [
+      "We look, show, ask and measure. This replaces a trip, not a certified inspection or expert assessment.",
+      "We only film with the consent of the person who owns the place. No recognizable strangers in the picture, no hidden recording.",
+      "We don’t take tasks aimed at a specific person (where they are, whether they are at home, who they meet).",
+      "The person on site does not buy, pick up, hand over, send or sign anything.",
+      "The person on site can refuse any task without any penalty."
+    ]
+  },
+  "form": {
+    "title": "Send a request",
+    "note": "Briefly describe what should be done. We will reply within 24 hours."
+  },
+  "faq": [
+    {
+      "q": "Does the request cost anything?",
+      "a": "No. The request is free and non-binding. You don’t pay anything on this page."
+    },
+    {
+      "q": "Who is the person on site?",
+      "a": "At the start we do it ourselves or ask someone from the region. We agree with you beforehand who it will be."
+    },
+    {
+      "q": "Can I also have something bought or picked up?",
+      "a": "No. During the test, the person on site does not buy, pick up, hand over or sign anything."
+    },
+    {
+      "q": "What happens after my request?",
+      "a": "We reply within 24 hours and work out with you whether and how we can do the task."
+    }
+  ],
+  "footer": {
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "imprint": "Imprint"
+  }
+}
